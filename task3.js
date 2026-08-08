@@ -17,9 +17,7 @@ const divisionNumbers = numbers2.map(divisionFunc);
 
 console.log("divisionNumbers :>> ", divisionNumbers);
 
-const cubNumb = numbers.map((n) => {
-  return n ** 3;
-});
+const cubNumb = numbers.map((n) => n ** 3);
 console.log("cubNumb :>> ", cubNumb);
 
 function toCube(el, index) {
@@ -27,9 +25,7 @@ function toCube(el, index) {
 }
 
 const cubNumb2 = numbers.forEach(toCube);
-const numIndex = numbers.findIndex((n) => {
-  return n ** 2 == 100;
-});
+const numIndex = numbers.findIndex((n) => n ** 2 == 100);
 
 console.log("numIndex:>> ", numIndex);
 
